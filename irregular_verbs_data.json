@@ -145,7 +145,16 @@
       "emoji": "🌊"
     }
   ],
-  "table2": [],
+  "table2": [
+    {
+      "present": "beat",
+      "past": "beat",
+      "past_participle": "beaten",
+      "present_participle": "beating",
+      "chinese": "擊敗",
+      "emoji": "🥁"
+    }
+  ],
   "table3": [
     {
       "present": "become",
@@ -646,14 +655,6 @@
       "present_participle": "bearing",
       "chinese": "承受",
       "emoji": "🐻"
-    },
-    {
-      "present": "beat",
-      "past": "beat",
-      "past_participle": "beaten",
-      "present_participle": "beating",
-      "chinese": "擊敗",
-      "emoji": "🥁"
     },
     {
       "present": "begin",

@@ -169,6 +169,22 @@ const verbData = {
       }
     ]
   },
+  table2: {
+    title: "🌈 Table 2: Special Pattern",
+    subtitle: "Present and Past Same, but Past Participle Different",
+    color: "#9370DB",
+    verbs: [
+      {
+        emoji: "🥁",
+        chinese: "擊敗",
+        present: "beat",
+        past: "beat",
+        past_participle: "beaten",
+        present_participle: "beating",
+        example: "We beat the other team 3-1."
+      }
+    ]
+  },
   table3: {
     title: "🦋 Table 3: Butterfly Verbs",
     subtitle: "Present and Past Participle are twins!",
@@ -695,7 +711,7 @@ const verbData = {
         example: "I thought about you all day."
       },
       {
-        emoji: "���",
+        emoji: "💡",
         chinese: "了解",
         present: "understand",
         past: "understood",
@@ -745,15 +761,6 @@ const verbData = {
         past_participle: "born",
         present_participle: "bearing",
         example: "She bore the pain bravely."
-      },
-      {
-        emoji: "🥁",
-        chinese: "擊敗",
-        present: "beat",
-        past: "beat",
-        past_participle: "beaten",
-        present_participle: "beating",
-        example: "We beat the other team 3-1."
       },
       {
         emoji: "🎬",
@@ -1154,6 +1161,7 @@ document.addEventListener('DOMContentLoaded', function() {
   
   // Populate all tables
   populateTable('table1', verbData.table1);
+  populateTable('table2', verbData.table2);
   populateTable('table3', verbData.table3);
   populateTable('table4', verbData.table4);
   populateTable('table5', verbData.table5);
@@ -1504,11 +1512,12 @@ console.log(`
 
 This magical application contains:
 • ${verbData.table1.verbs.length} Triple Match Verbs 💫
+• ${verbData.table2.verbs.length} Special Pattern Verbs 🌈
 • ${verbData.table3.verbs.length} Butterfly Verbs 🦋
 • ${verbData.table4.verbs.length} Twin Ending Verbs 💝
 • ${verbData.table5.verbs.length} Rainbow Verbs 🌟
 
-Total: ${verbData.table1.verbs.length + verbData.table3.verbs.length + verbData.table4.verbs.length + verbData.table5.verbs.length} magical verbs to learn!
+Total: ${verbData.table1.verbs.length + verbData.table2.verbs.length + verbData.table3.verbs.length + verbData.table4.verbs.length + verbData.table5.verbs.length} magical verbs to learn!
 
 🎙️ NEW: Text-to-Speech functionality! 🔊
 Click on any verb to discover its magic!
@@ -1517,7 +1526,7 @@ Click the 🔊 buttons to hear pronunciations!
 ✨
 `);
 
-const QUIZ_TABLES = ['table1', 'table3', 'table4', 'table5'];
+const QUIZ_TABLES = ['table1', 'table2', 'table3', 'table4', 'table5'];
 const QUIZ_FIELDS = [
   { key: 'past', label: 'Past 過去式' },
   { key: 'past_participle', label: 'Past participle 過去分詞' },

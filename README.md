@@ -43,7 +43,7 @@ In Quiz, choose a range: which tables, and a first-letter span (for example A to
 | 表 | 規律 |
 | --- | --- |
 | Table 1 Triple Match | 現在式、過去式、過去分詞相同 |
-| Table 2 Special Pattern | 現在式和過去式相同，過去分詞不同。常見動詞幾乎沒有這一式 |
+| Table 2 Special Pattern | 現在式和過去式相同，過去分詞不同。這一式只有 beat |
 | Table 3 Butterfly | 現在式和過去分詞相同 |
 | Table 4 Twin Ending | 過去式和過去分詞相同 |
 | Table 5 Rainbow | 三個形式都不同 |
@@ -55,7 +55,7 @@ In Quiz, choose a range: which tables, and a first-letter span (for example A to
 | Table | Pattern |
 | --- | --- |
 | Table 1 Triple Match | Present, past, and past participle are the same |
-| Table 2 Special Pattern | Present and past match; the past participle does not. Almost no common verb follows this |
+| Table 2 Special Pattern | Present and past match; the past participle does not. beat is the only one |
 | Table 3 Butterfly | Present and past participle match |
 | Table 4 Twin Ending | Past and past participle match |
 | Table 5 Rainbow | All three forms are different |
