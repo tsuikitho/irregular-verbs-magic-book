@@ -1,0 +1,987 @@
+{
+  "table1": [
+    {
+      "present": "bet",
+      "past": "bet",
+      "past_participle": "bet",
+      "present_participle": "betting",
+      "chinese": "打賭",
+      "emoji": "🎲"
+    },
+    {
+      "present": "bid",
+      "past": "bid",
+      "past_participle": "bid",
+      "present_participle": "bidding",
+      "chinese": "出價",
+      "emoji": "💰"
+    },
+    {
+      "present": "broadcast",
+      "past": "broadcast",
+      "past_participle": "broadcast",
+      "present_participle": "broadcasting",
+      "chinese": "廣播",
+      "emoji": "📻"
+    },
+    {
+      "present": "burst",
+      "past": "burst",
+      "past_participle": "burst",
+      "present_participle": "bursting",
+      "chinese": "爆炸",
+      "emoji": "💥"
+    },
+    {
+      "present": "cast",
+      "past": "cast",
+      "past_participle": "cast",
+      "present_participle": "casting",
+      "chinese": "投擲",
+      "emoji": "🎯"
+    },
+    {
+      "present": "cost",
+      "past": "cost",
+      "past_participle": "cost",
+      "present_participle": "costing",
+      "chinese": "花費",
+      "emoji": "💵"
+    },
+    {
+      "present": "cut",
+      "past": "cut",
+      "past_participle": "cut",
+      "present_participle": "cutting",
+      "chinese": "切",
+      "emoji": "✂️"
+    },
+    {
+      "present": "hit",
+      "past": "hit",
+      "past_participle": "hit",
+      "present_participle": "hitting",
+      "chinese": "打擊",
+      "emoji": "👊"
+    },
+    {
+      "present": "hurt",
+      "past": "hurt",
+      "past_participle": "hurt",
+      "present_participle": "hurting",
+      "chinese": "傷害",
+      "emoji": "🤕"
+    },
+    {
+      "present": "let",
+      "past": "let",
+      "past_participle": "let",
+      "present_participle": "letting",
+      "chinese": "讓",
+      "emoji": "🙋"
+    },
+    {
+      "present": "put",
+      "past": "put",
+      "past_participle": "put",
+      "present_participle": "putting",
+      "chinese": "放",
+      "emoji": "📦"
+    },
+    {
+      "present": "quit",
+      "past": "quit",
+      "past_participle": "quit",
+      "present_participle": "quitting",
+      "chinese": "放棄",
+      "emoji": "🚪"
+    },
+    {
+      "present": "read",
+      "past": "read",
+      "past_participle": "read",
+      "present_participle": "reading",
+      "chinese": "閱讀",
+      "emoji": "📖"
+    },
+    {
+      "present": "set",
+      "past": "set",
+      "past_participle": "set",
+      "present_participle": "setting",
+      "chinese": "設置",
+      "emoji": "⚙️"
+    },
+    {
+      "present": "shed",
+      "past": "shed",
+      "past_participle": "shed",
+      "present_participle": "shedding",
+      "chinese": "脫落",
+      "emoji": "🍂"
+    },
+    {
+      "present": "shut",
+      "past": "shut",
+      "past_participle": "shut",
+      "present_participle": "shutting",
+      "chinese": "關閉",
+      "emoji": "🚪"
+    },
+    {
+      "present": "split",
+      "past": "split",
+      "past_participle": "split",
+      "present_participle": "splitting",
+      "chinese": "分裂",
+      "emoji": "✂️"
+    },
+    {
+      "present": "spread",
+      "past": "spread",
+      "past_participle": "spread",
+      "present_participle": "spreading",
+      "chinese": "傳播",
+      "emoji": "🌊"
+    }
+  ],
+  "table2": [],
+  "table3": [
+    {
+      "present": "become",
+      "past": "became",
+      "past_participle": "become",
+      "present_participle": "becoming",
+      "chinese": "成為",
+      "emoji": "🦋"
+    },
+    {
+      "present": "come",
+      "past": "came",
+      "past_participle": "come",
+      "present_participle": "coming",
+      "chinese": "來",
+      "emoji": "👣"
+    },
+    {
+      "present": "run",
+      "past": "ran",
+      "past_participle": "run",
+      "present_participle": "running",
+      "chinese": "跑",
+      "emoji": "🏃"
+    }
+  ],
+  "table4": [
+    {
+      "present": "bend",
+      "past": "bent",
+      "past_participle": "bent",
+      "present_participle": "bending",
+      "chinese": "彎曲",
+      "emoji": "🏹"
+    },
+    {
+      "present": "bleed",
+      "past": "bled",
+      "past_participle": "bled",
+      "present_participle": "bleeding",
+      "chinese": "流血",
+      "emoji": "🩸"
+    },
+    {
+      "present": "breed",
+      "past": "bred",
+      "past_participle": "bred",
+      "present_participle": "breeding",
+      "chinese": "繁殖",
+      "emoji": "🐣"
+    },
+    {
+      "present": "bring",
+      "past": "brought",
+      "past_participle": "brought",
+      "present_participle": "bringing",
+      "chinese": "帶來",
+      "emoji": "🎁"
+    },
+    {
+      "present": "build",
+      "past": "built",
+      "past_participle": "built",
+      "present_participle": "building",
+      "chinese": "建造",
+      "emoji": "🏗️"
+    },
+    {
+      "present": "buy",
+      "past": "bought",
+      "past_participle": "bought",
+      "present_participle": "buying",
+      "chinese": "買",
+      "emoji": "🛒"
+    },
+    {
+      "present": "catch",
+      "past": "caught",
+      "past_participle": "caught",
+      "present_participle": "catching",
+      "chinese": "抓住",
+      "emoji": "🪤"
+    },
+    {
+      "present": "cling",
+      "past": "clung",
+      "past_participle": "clung",
+      "present_participle": "clinging",
+      "chinese": "緊貼",
+      "emoji": "🤗"
+    },
+    {
+      "present": "creep",
+      "past": "crept",
+      "past_participle": "crept",
+      "present_participle": "creeping",
+      "chinese": "爬行",
+      "emoji": "🐛"
+    },
+    {
+      "present": "deal",
+      "past": "dealt",
+      "past_participle": "dealt",
+      "present_participle": "dealing",
+      "chinese": "處理",
+      "emoji": "🃏"
+    },
+    {
+      "present": "dig",
+      "past": "dug",
+      "past_participle": "dug",
+      "present_participle": "digging",
+      "chinese": "挖掘",
+      "emoji": "⛏️"
+    },
+    {
+      "present": "feed",
+      "past": "fed",
+      "past_participle": "fed",
+      "present_participle": "feeding",
+      "chinese": "餵",
+      "emoji": "🍼"
+    },
+    {
+      "present": "feel",
+      "past": "felt",
+      "past_participle": "felt",
+      "present_participle": "feeling",
+      "chinese": "感覺",
+      "emoji": "❤️"
+    },
+    {
+      "present": "fight",
+      "past": "fought",
+      "past_participle": "fought",
+      "present_participle": "fighting",
+      "chinese": "打架",
+      "emoji": "🥊"
+    },
+    {
+      "present": "find",
+      "past": "found",
+      "past_participle": "found",
+      "present_participle": "finding",
+      "chinese": "找到",
+      "emoji": "🔍"
+    },
+    {
+      "present": "flee",
+      "past": "fled",
+      "past_participle": "fled",
+      "present_participle": "fleeing",
+      "chinese": "逃離",
+      "emoji": "🏃💨"
+    },
+    {
+      "present": "get",
+      "past": "got",
+      "past_participle": "got",
+      "present_participle": "getting",
+      "chinese": "得到",
+      "emoji": "✅"
+    },
+    {
+      "present": "grind",
+      "past": "ground",
+      "past_participle": "ground",
+      "present_participle": "grinding",
+      "chinese": "研磨",
+      "emoji": "⚙️"
+    },
+    {
+      "present": "hang",
+      "past": "hung",
+      "past_participle": "hung",
+      "present_participle": "hanging",
+      "chinese": "懸掛",
+      "emoji": "🖼️"
+    },
+    {
+      "present": "have",
+      "past": "had",
+      "past_participle": "had",
+      "present_participle": "having",
+      "chinese": "有",
+      "emoji": "🎁"
+    },
+    {
+      "present": "hear",
+      "past": "heard",
+      "past_participle": "heard",
+      "present_participle": "hearing",
+      "chinese": "聽見",
+      "emoji": "👂"
+    },
+    {
+      "present": "hold",
+      "past": "held",
+      "past_participle": "held",
+      "present_participle": "holding",
+      "chinese": "拿著",
+      "emoji": "🤲"
+    },
+    {
+      "present": "keep",
+      "past": "kept",
+      "past_participle": "kept",
+      "present_participle": "keeping",
+      "chinese": "保持",
+      "emoji": "🔐"
+    },
+    {
+      "present": "kneel",
+      "past": "knelt",
+      "past_participle": "knelt",
+      "present_participle": "kneeling",
+      "chinese": "跪",
+      "emoji": "🙏"
+    },
+    {
+      "present": "lay",
+      "past": "laid",
+      "past_participle": "laid",
+      "present_participle": "laying",
+      "chinese": "放置",
+      "emoji": "🥚"
+    },
+    {
+      "present": "lead",
+      "past": "led",
+      "past_participle": "led",
+      "present_participle": "leading",
+      "chinese": "帶領",
+      "emoji": "🎯"
+    },
+    {
+      "present": "leave",
+      "past": "left",
+      "past_participle": "left",
+      "present_participle": "leaving",
+      "chinese": "離開",
+      "emoji": "🚶"
+    },
+    {
+      "present": "lend",
+      "past": "lent",
+      "past_participle": "lent",
+      "present_participle": "lending",
+      "chinese": "借出",
+      "emoji": "💳"
+    },
+    {
+      "present": "light",
+      "past": "lit",
+      "past_participle": "lit",
+      "present_participle": "lighting",
+      "chinese": "點亮",
+      "emoji": "💡"
+    },
+    {
+      "present": "lose",
+      "past": "lost",
+      "past_participle": "lost",
+      "present_participle": "losing",
+      "chinese": "失去",
+      "emoji": "😢"
+    },
+    {
+      "present": "make",
+      "past": "made",
+      "past_participle": "made",
+      "present_participle": "making",
+      "chinese": "製作",
+      "emoji": "🛠️"
+    },
+    {
+      "present": "mean",
+      "past": "meant",
+      "past_participle": "meant",
+      "present_participle": "meaning",
+      "chinese": "意思是",
+      "emoji": "💭"
+    },
+    {
+      "present": "meet",
+      "past": "met",
+      "past_participle": "met",
+      "present_participle": "meeting",
+      "chinese": "遇見",
+      "emoji": "🤝"
+    },
+    {
+      "present": "pay",
+      "past": "paid",
+      "past_participle": "paid",
+      "present_participle": "paying",
+      "chinese": "支付",
+      "emoji": "💰"
+    },
+    {
+      "present": "say",
+      "past": "said",
+      "past_participle": "said",
+      "present_participle": "saying",
+      "chinese": "說",
+      "emoji": "💬"
+    },
+    {
+      "present": "seek",
+      "past": "sought",
+      "past_participle": "sought",
+      "present_participle": "seeking",
+      "chinese": "尋找",
+      "emoji": "🔎"
+    },
+    {
+      "present": "sell",
+      "past": "sold",
+      "past_participle": "sold",
+      "present_participle": "selling",
+      "chinese": "賣",
+      "emoji": "🏪"
+    },
+    {
+      "present": "send",
+      "past": "sent",
+      "past_participle": "sent",
+      "present_participle": "sending",
+      "chinese": "寄",
+      "emoji": "📮"
+    },
+    {
+      "present": "shine",
+      "past": "shone",
+      "past_participle": "shone",
+      "present_participle": "shining",
+      "chinese": "發光",
+      "emoji": "✨"
+    },
+    {
+      "present": "shoot",
+      "past": "shot",
+      "past_participle": "shot",
+      "present_participle": "shooting",
+      "chinese": "射擊",
+      "emoji": "🎯"
+    },
+    {
+      "present": "sit",
+      "past": "sat",
+      "past_participle": "sat",
+      "present_participle": "sitting",
+      "chinese": "坐",
+      "emoji": "🪑"
+    },
+    {
+      "present": "sleep",
+      "past": "slept",
+      "past_participle": "slept",
+      "present_participle": "sleeping",
+      "chinese": "睡覺",
+      "emoji": "😴"
+    },
+    {
+      "present": "slide",
+      "past": "slid",
+      "past_participle": "slid",
+      "present_participle": "sliding",
+      "chinese": "滑行",
+      "emoji": "🛷"
+    },
+    {
+      "present": "spend",
+      "past": "spent",
+      "past_participle": "spent",
+      "present_participle": "spending",
+      "chinese": "花費",
+      "emoji": "💸"
+    },
+    {
+      "present": "spin",
+      "past": "spun",
+      "past_participle": "spun",
+      "present_participle": "spinning",
+      "chinese": "旋轉",
+      "emoji": "🌀"
+    },
+    {
+      "present": "stand",
+      "past": "stood",
+      "past_participle": "stood",
+      "present_participle": "standing",
+      "chinese": "站立",
+      "emoji": "🧍"
+    },
+    {
+      "present": "stick",
+      "past": "stuck",
+      "past_participle": "stuck",
+      "present_participle": "sticking",
+      "chinese": "黏",
+      "emoji": "📌"
+    },
+    {
+      "present": "sting",
+      "past": "stung",
+      "past_participle": "stung",
+      "present_participle": "stinging",
+      "chinese": "叮",
+      "emoji": "🐝"
+    },
+    {
+      "present": "strike",
+      "past": "struck",
+      "past_participle": "struck",
+      "present_participle": "striking",
+      "chinese": "打擊",
+      "emoji": "⚡"
+    },
+    {
+      "present": "sweep",
+      "past": "swept",
+      "past_participle": "swept",
+      "present_participle": "sweeping",
+      "chinese": "掃",
+      "emoji": "🧹"
+    },
+    {
+      "present": "swing",
+      "past": "swung",
+      "past_participle": "swung",
+      "present_participle": "swinging",
+      "chinese": "擺盪",
+      "emoji": "🎢"
+    },
+    {
+      "present": "teach",
+      "past": "taught",
+      "past_participle": "taught",
+      "present_participle": "teaching",
+      "chinese": "教",
+      "emoji": "👨‍🏫"
+    },
+    {
+      "present": "tell",
+      "past": "told",
+      "past_participle": "told",
+      "present_participle": "telling",
+      "chinese": "告訴",
+      "emoji": "🗣️"
+    },
+    {
+      "present": "think",
+      "past": "thought",
+      "past_participle": "thought",
+      "present_participle": "thinking",
+      "chinese": "想",
+      "emoji": "🤔"
+    },
+    {
+      "present": "understand",
+      "past": "understood",
+      "past_participle": "understood",
+      "present_participle": "understanding",
+      "chinese": "了解",
+      "emoji": "💡"
+    },
+    {
+      "present": "win",
+      "past": "won",
+      "past_participle": "won",
+      "present_participle": "winning",
+      "chinese": "贏",
+      "emoji": "🏆"
+    },
+    {
+      "present": "wind",
+      "past": "wound",
+      "past_participle": "wound",
+      "present_participle": "winding",
+      "chinese": "纏繞",
+      "emoji": "🌀"
+    }
+  ],
+  "table5": [
+    {
+      "present": "be",
+      "past": "was/were",
+      "past_participle": "been",
+      "present_participle": "being",
+      "chinese": "是",
+      "emoji": "✨"
+    },
+    {
+      "present": "bear",
+      "past": "bore",
+      "past_participle": "born",
+      "present_participle": "bearing",
+      "chinese": "承受",
+      "emoji": "🐻"
+    },
+    {
+      "present": "beat",
+      "past": "beat",
+      "past_participle": "beaten",
+      "present_participle": "beating",
+      "chinese": "擊敗",
+      "emoji": "🥁"
+    },
+    {
+      "present": "begin",
+      "past": "began",
+      "past_participle": "begun",
+      "present_participle": "beginning",
+      "chinese": "開始",
+      "emoji": "🎬"
+    },
+    {
+      "present": "bite",
+      "past": "bit",
+      "past_participle": "bitten",
+      "present_participle": "biting",
+      "chinese": "咬",
+      "emoji": "🦷"
+    },
+    {
+      "present": "blow",
+      "past": "blew",
+      "past_participle": "blown",
+      "present_participle": "blowing",
+      "chinese": "吹",
+      "emoji": "💨"
+    },
+    {
+      "present": "break",
+      "past": "broke",
+      "past_participle": "broken",
+      "present_participle": "breaking",
+      "chinese": "打破",
+      "emoji": "💔"
+    },
+    {
+      "present": "choose",
+      "past": "chose",
+      "past_participle": "chosen",
+      "present_participle": "choosing",
+      "chinese": "選擇",
+      "emoji": "✅"
+    },
+    {
+      "present": "do",
+      "past": "did",
+      "past_participle": "done",
+      "present_participle": "doing",
+      "chinese": "做",
+      "emoji": "✔️"
+    },
+    {
+      "present": "draw",
+      "past": "drew",
+      "past_participle": "drawn",
+      "present_participle": "drawing",
+      "chinese": "畫",
+      "emoji": "🎨"
+    },
+    {
+      "present": "drink",
+      "past": "drank",
+      "past_participle": "drunk",
+      "present_participle": "drinking",
+      "chinese": "喝",
+      "emoji": "🥤"
+    },
+    {
+      "present": "drive",
+      "past": "drove",
+      "past_participle": "driven",
+      "present_participle": "driving",
+      "chinese": "開車",
+      "emoji": "🚗"
+    },
+    {
+      "present": "eat",
+      "past": "ate",
+      "past_participle": "eaten",
+      "present_participle": "eating",
+      "chinese": "吃",
+      "emoji": "🍽️"
+    },
+    {
+      "present": "fall",
+      "past": "fell",
+      "past_participle": "fallen",
+      "present_participle": "falling",
+      "chinese": "跌倒",
+      "emoji": "🍂"
+    },
+    {
+      "present": "fly",
+      "past": "flew",
+      "past_participle": "flown",
+      "present_participle": "flying",
+      "chinese": "飛",
+      "emoji": "✈️"
+    },
+    {
+      "present": "forbid",
+      "past": "forbade",
+      "past_participle": "forbidden",
+      "present_participle": "forbidding",
+      "chinese": "禁止",
+      "emoji": "🚫"
+    },
+    {
+      "present": "forget",
+      "past": "forgot",
+      "past_participle": "forgotten",
+      "present_participle": "forgetting",
+      "chinese": "忘記",
+      "emoji": "🤦"
+    },
+    {
+      "present": "forgive",
+      "past": "forgave",
+      "past_participle": "forgiven",
+      "present_participle": "forgiving",
+      "chinese": "原諒",
+      "emoji": "🙏"
+    },
+    {
+      "present": "freeze",
+      "past": "froze",
+      "past_participle": "frozen",
+      "present_participle": "freezing",
+      "chinese": "冷凍",
+      "emoji": "❄️"
+    },
+    {
+      "present": "give",
+      "past": "gave",
+      "past_participle": "given",
+      "present_participle": "giving",
+      "chinese": "給",
+      "emoji": "🎁"
+    },
+    {
+      "present": "go",
+      "past": "went",
+      "past_participle": "gone",
+      "present_participle": "going",
+      "chinese": "去",
+      "emoji": "🚶"
+    },
+    {
+      "present": "grow",
+      "past": "grew",
+      "past_participle": "grown",
+      "present_participle": "growing",
+      "chinese": "成長",
+      "emoji": "🌱"
+    },
+    {
+      "present": "hide",
+      "past": "hid",
+      "past_participle": "hidden",
+      "present_participle": "hiding",
+      "chinese": "隱藏",
+      "emoji": "🙈"
+    },
+    {
+      "present": "know",
+      "past": "knew",
+      "past_participle": "known",
+      "present_participle": "knowing",
+      "chinese": "知道",
+      "emoji": "🧠"
+    },
+    {
+      "present": "lie",
+      "past": "lay",
+      "past_participle": "lain",
+      "present_participle": "lying",
+      "chinese": "躺",
+      "emoji": "🛏️"
+    },
+    {
+      "present": "ride",
+      "past": "rode",
+      "past_participle": "ridden",
+      "present_participle": "riding",
+      "chinese": "騎",
+      "emoji": "🚴"
+    },
+    {
+      "present": "ring",
+      "past": "rang",
+      "past_participle": "rung",
+      "present_participle": "ringing",
+      "chinese": "響",
+      "emoji": "🔔"
+    },
+    {
+      "present": "rise",
+      "past": "rose",
+      "past_participle": "risen",
+      "present_participle": "rising",
+      "chinese": "升起",
+      "emoji": "🌅"
+    },
+    {
+      "present": "see",
+      "past": "saw",
+      "past_participle": "seen",
+      "present_participle": "seeing",
+      "chinese": "看見",
+      "emoji": "👁️"
+    },
+    {
+      "present": "shake",
+      "past": "shook",
+      "past_participle": "shaken",
+      "present_participle": "shaking",
+      "chinese": "搖",
+      "emoji": "🤝"
+    },
+    {
+      "present": "show",
+      "past": "showed",
+      "past_participle": "shown",
+      "present_participle": "showing",
+      "chinese": "展示",
+      "emoji": "🎭"
+    },
+    {
+      "present": "shrink",
+      "past": "shrank",
+      "past_participle": "shrunk",
+      "present_participle": "shrinking",
+      "chinese": "縮小",
+      "emoji": "📏"
+    },
+    {
+      "present": "sing",
+      "past": "sang",
+      "past_participle": "sung",
+      "present_participle": "singing",
+      "chinese": "唱歌",
+      "emoji": "🎤"
+    },
+    {
+      "present": "sink",
+      "past": "sank",
+      "past_participle": "sunk",
+      "present_participle": "sinking",
+      "chinese": "下沉",
+      "emoji": "⚓"
+    },
+    {
+      "present": "speak",
+      "past": "spoke",
+      "past_participle": "spoken",
+      "present_participle": "speaking",
+      "chinese": "說話",
+      "emoji": "🗣️"
+    },
+    {
+      "present": "steal",
+      "past": "stole",
+      "past_participle": "stolen",
+      "present_participle": "stealing",
+      "chinese": "偷",
+      "emoji": "🦹"
+    },
+    {
+      "present": "swim",
+      "past": "swam",
+      "past_participle": "swum",
+      "present_participle": "swimming",
+      "chinese": "游泳",
+      "emoji": "🏊"
+    },
+    {
+      "present": "take",
+      "past": "took",
+      "past_participle": "taken",
+      "present_participle": "taking",
+      "chinese": "拿",
+      "emoji": "🤲"
+    },
+    {
+      "present": "tear",
+      "past": "tore",
+      "past_participle": "torn",
+      "present_participle": "tearing",
+      "chinese": "撕",
+      "emoji": "📄"
+    },
+    {
+      "present": "throw",
+      "past": "threw",
+      "past_participle": "thrown",
+      "present_participle": "throwing",
+      "chinese": "投擲",
+      "emoji": "🎯"
+    },
+    {
+      "present": "wake",
+      "past": "woke",
+      "past_participle": "woken",
+      "present_participle": "waking",
+      "chinese": "醒來",
+      "emoji": "⏰"
+    },
+    {
+      "present": "wear",
+      "past": "wore",
+      "past_participle": "worn",
+      "present_participle": "wearing",
+      "chinese": "穿",
+      "emoji": "👔"
+    },
+    {
+      "present": "weave",
+      "past": "wove",
+      "past_participle": "woven",
+      "present_participle": "weaving",
+      "chinese": "編織",
+      "emoji": "🧵"
+    },
+    {
+      "present": "write",
+      "past": "wrote",
+      "past_participle": "written",
+      "present_participle": "writing",
+      "chinese": "寫",
+      "emoji": "✍️"
+    }
+  ]
+}

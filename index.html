@@ -1,0 +1,240 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Irregular Verbs Magic Book ✨</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="magical-bg"></div>
+    
+    <div class="container">
+        <header class="header">
+            <h1 class="title">🌟 Irregular Verbs Magic Book 🌟</h1>
+            <p class="subtitle">Learn English verbs in the most magical way! ✨</p>
+        </header>
+
+        <nav class="mode-switch" aria-label="Mode">
+            <button type="button" class="mode-btn is-active" id="mode-study">📖 Magic Book</button>
+            <button type="button" class="mode-btn" id="mode-quiz">✨ Quiz</button>
+        </nav>
+
+        <div id="study-view">
+        <!-- Table 1: Triple Match Verbs -->
+        <section class="table-section" data-theme="pink">
+            <div class="table-header">
+                <h2 class="table-title">💫 Table 1: Triple Match Verbs</h2>
+                <p class="table-subtitle">All three forms are exactly the same!</p>
+            </div>
+            <div class="verb-table">
+                <div class="table-headers">
+                    <div>🎭</div>
+                    <div>中文</div>
+                    <div>Present</div>
+                    <div>Past</div>
+                    <div>Past Participle</div>
+                    <div>Present Participle</div>
+                </div>
+                <div id="table1-content" class="table-content"></div>
+            </div>
+        </section>
+
+        <!-- Table 2: Special Pattern -->
+        <section class="table-section" data-theme="purple">
+            <div class="table-header">
+                <h2 class="table-title">🌈 Table 2: Special Pattern</h2>
+                <p class="table-subtitle">Present and Past Same, but Past Participle Different</p>
+            </div>
+            <div class="special-note">
+                <div class="note-content">
+                    <span class="note-emoji">✨</span>
+                    <p>This pattern is super rare! No common verbs follow this magic pattern. ✨</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Table 3: Butterfly Verbs -->
+        <section class="table-section" data-theme="blue">
+            <div class="table-header">
+                <h2 class="table-title">🦋 Table 3: Butterfly Verbs</h2>
+                <p class="table-subtitle">Present and Past Participle are twins!</p>
+            </div>
+            <div class="verb-table">
+                <div class="table-headers">
+                    <div>🎭</div>
+                    <div>中文</div>
+                    <div>Present</div>
+                    <div>Past</div>
+                    <div>Past Participle</div>
+                    <div>Present Participle</div>
+                </div>
+                <div id="table3-content" class="table-content"></div>
+            </div>
+        </section>
+
+        <!-- Table 4: Twin Ending Verbs -->
+        <section class="table-section" data-theme="green">
+            <div class="table-header">
+                <h2 class="table-title">💝 Table 4: Twin Ending Verbs</h2>
+                <p class="table-subtitle">Past and Past Participle are best friends!</p>
+            </div>
+            <div class="verb-table">
+                <div class="table-headers">
+                    <div>🎭</div>
+                    <div>中文</div>
+                    <div>Present</div>
+                    <div>Past</div>
+                    <div>Past Participle</div>
+                    <div>Present Participle</div>
+                </div>
+                <div id="table4-content" class="table-content"></div>
+            </div>
+        </section>
+
+        <!-- Table 5: Rainbow Verbs -->
+        <section class="table-section" data-theme="rainbow">
+            <div class="table-header">
+                <h2 class="table-title">🌟 Table 5: Rainbow Verbs</h2>
+                <p class="table-subtitle">All three forms are different - like a rainbow!</p>
+            </div>
+            <div class="verb-table">
+                <div class="table-headers">
+                    <div>🎭</div>
+                    <div>中文</div>
+                    <div>Present</div>
+                    <div>Past</div>
+                    <div>Past Participle</div>
+                    <div>Present Participle</div>
+                </div>
+                <div id="table5-content" class="table-content"></div>
+            </div>
+        </section>
+        </div>
+
+        <div id="quiz-view" class="quiz-view" hidden>
+            <section id="quiz-setup" class="quiz-card">
+                <div class="quiz-banner">
+                    <h2 class="quiz-heading">✨ Verb Quiz</h2>
+                    <p class="quiz-lead">See the present form, then type the other three.<br>看到現在式，寫出其餘三個形式。</p>
+                </div>
+                <div class="quiz-panel">
+                    <fieldset class="quiz-tables">
+                        <legend>Tables 表格</legend>
+                        <div id="quiz-table-options" class="quiz-table-options"></div>
+                    </fieldset>
+
+                    <fieldset class="quiz-letters">
+                        <legend>First letter 字首</legend>
+                        <div class="quiz-letter-row">
+                            <label>From 由
+                                <select id="quiz-letter-from" aria-label="First letter from"></select>
+                            </label>
+                            <label>to 至
+                                <select id="quiz-letter-to" aria-label="First letter to"></select>
+                            </label>
+                        </div>
+                        <p class="quiz-hint">Tables and letters both apply. Leave A–Z to use whole tables. 表格同字首會一齊篩。字首保持 A–Z 就等於只按表格。</p>
+                    </fieldset>
+
+                    <label class="quiz-count">Questions 題數
+                        <input type="number" id="quiz-count" value="10" min="1" max="200" inputmode="numeric">
+                    </label>
+                    <p id="quiz-setup-note" class="quiz-note" role="status"></p>
+                    <button type="button" id="quiz-start" class="quiz-primary">Start 開始</button>
+                </div>
+            </section>
+
+            <section id="quiz-play" class="quiz-card" hidden>
+                <div class="quiz-banner">
+                    <p id="quiz-progress" class="quiz-progress"></p>
+                </div>
+                <div class="quiz-panel">
+                    <p id="quiz-prompt-emoji" class="quiz-emoji" aria-hidden="true"></p>
+                    <p id="quiz-prompt-chinese" class="quiz-chinese"></p>
+                    <p id="quiz-prompt-present" class="quiz-present"></p>
+                    <form id="quiz-form" class="quiz-form" autocomplete="off">
+                        <label>Past 過去式
+                            <input id="quiz-past" name="past" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next">
+                        </label>
+                        <label>Past participle 過去分詞
+                            <input id="quiz-past-participle" name="past_participle" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="next">
+                        </label>
+                        <label>Present participle 現在分詞
+                            <input id="quiz-present-participle" name="present_participle" autocomplete="off" autocapitalize="off" autocorrect="off" spellcheck="false" enterkeyhint="done">
+                        </label>
+                        <button type="submit" id="quiz-next" class="quiz-primary">Next 下一題</button>
+                    </form>
+                </div>
+            </section>
+
+            <section id="quiz-results" class="quiz-card" hidden>
+                <div class="quiz-banner">
+                    <h2 id="quiz-result-title" class="quiz-heading"></h2>
+                </div>
+                <div class="quiz-panel">
+                    <img id="quiz-result-image" class="quiz-result-image" alt="">
+                    <p id="quiz-result-message" class="quiz-message"></p>
+                    <p id="quiz-result-score" class="quiz-score"></p>
+                    <div id="quiz-misses" class="quiz-misses"></div>
+                    <div class="quiz-actions">
+                        <button type="button" id="quiz-retry" class="quiz-primary">Try again 再測一次</button>
+                        <button type="button" id="quiz-back-setup" class="quiz-secondary">Change range 改範圍</button>
+                        <button type="button" id="quiz-back-book" class="quiz-secondary">Magic Book 回到字表</button>
+                    </div>
+                </div>
+            </section>
+        </div>
+    </div>
+
+    <!-- Modal -->
+    <div id="verb-modal" class="modal">
+        <div class="modal-content">
+            <button class="close-btn" onclick="closeModal()">&times;</button>
+            <div class="modal-body">
+                <div class="modal-emoji" id="modal-emoji">🌟</div>
+                <h3 class="modal-chinese" id="modal-chinese">中文意思</h3>
+                <div class="modal-forms">
+                    <div class="form-item">
+                        <label>Present:</label>
+                        <div class="form-with-tts">
+                            <span id="modal-present">verb</span>
+                            <button class="tts-btn" data-text-id="modal-present" aria-label="Click to hear pronunciation" title="Click to hear pronunciation">🔊</button>
+                        </div>
+                    </div>
+                    <div class="form-item">
+                        <label>Past:</label>
+                        <div class="form-with-tts">
+                            <span id="modal-past">verb</span>
+                            <button class="tts-btn" data-text-id="modal-past" aria-label="Click to hear pronunciation" title="Click to hear pronunciation">🔊</button>
+                        </div>
+                    </div>
+                    <div class="form-item">
+                        <label>Past Participle:</label>
+                        <div class="form-with-tts">
+                            <span id="modal-past-participle">verb</span>
+                            <button class="tts-btn" data-text-id="modal-past-participle" aria-label="Click to hear pronunciation" title="Click to hear pronunciation">🔊</button>
+                        </div>
+                    </div>
+                    <div class="form-item">
+                        <label>Present Participle:</label>
+                        <div class="form-with-tts">
+                            <span id="modal-present-participle">verb</span>
+                            <button class="tts-btn" data-text-id="modal-present-participle" aria-label="Click to hear pronunciation" title="Click to hear pronunciation">🔊</button>
+                        </div>
+                    </div>
+                </div>
+                <div class="modal-example">
+                    <div class="example-header">
+                        <h4>Example Sentence:</h4>
+                        <button class="tts-btn tts-btn-sentence" data-text-id="modal-example" aria-label="Click to hear example sentence" title="Click to hear example sentence">🔊</button>
+                    </div>
+                    <p id="modal-example">This is an example sentence.</p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="app.js"></script>
+</body>
+</html>
